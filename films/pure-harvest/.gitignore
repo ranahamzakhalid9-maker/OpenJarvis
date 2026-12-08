@@ -1,0 +1,5 @@
+# generated: re-create with tts_say/split_takes/build_narration, prep_assets and render.py
+out/
+audio/
+assets/prep/
+__pycache__/
