@@ -1,5 +1,121 @@
 {
  "grade": "natural",
- "photos": [],
- "recreations": []
+ "photos": [
+  {
+   "id": "P01",
+   "file": "01_classified_file.jpg",
+   "kind": "photo",
+   "what": "01_classified_file",
+   "credit": "AI-generated illustration supplied by the client"
+  },
+  {
+   "id": "P03a",
+   "file": "03a_shergarh_team.jpg",
+   "kind": "photo",
+   "what": "03a_shergarh_team",
+   "credit": "AI-generated illustration supplied by the client"
+  },
+  {
+   "id": "P03b",
+   "file": "03b_cheetah_team.jpg",
+   "kind": "photo",
+   "what": "03b_cheetah_team",
+   "credit": "AI-generated illustration supplied by the client"
+  },
+  {
+   "id": "P04",
+   "file": "04_biryani.jpg",
+   "kind": "photo",
+   "what": "04_biryani",
+   "credit": "AI-generated illustration supplied by the client"
+  },
+  {
+   "id": "P05a",
+   "file": "05a_rope_pull_left.jpg",
+   "kind": "photo",
+   "what": "05a_rope_pull_left",
+   "credit": "AI-generated illustration supplied by the client"
+  },
+  {
+   "id": "P05b",
+   "file": "05b_rope_pull_right.jpg",
+   "kind": "photo",
+   "what": "05b_rope_pull_right",
+   "credit": "AI-generated illustration supplied by the client"
+  },
+  {
+   "id": "P06a",
+   "file": "06a_panting.jpg",
+   "kind": "photo",
+   "what": "06a_panting",
+   "credit": "AI-generated illustration supplied by the client"
+  },
+  {
+   "id": "P06b",
+   "file": "06b_chai_on_rope.jpg",
+   "kind": "photo",
+   "what": "06b_chai_on_rope",
+   "credit": "AI-generated illustration supplied by the client"
+  },
+  {
+   "id": "P07",
+   "file": "07_flag.jpg",
+   "kind": "photo",
+   "what": "07_flag",
+   "credit": "AI-generated illustration supplied by the client"
+  },
+  {
+   "id": "P08",
+   "file": "08_naani_phone.jpg",
+   "kind": "photo",
+   "what": "08_naani_phone",
+   "credit": "AI-generated illustration supplied by the client"
+  },
+  {
+   "id": "P09a",
+   "file": "09a_chakki_atta.jpg",
+   "kind": "photo",
+   "what": "09a_chakki_atta",
+   "credit": "AI-generated illustration supplied by the client"
+  },
+  {
+   "id": "P09b",
+   "file": "09b_ghee_jars.jpg",
+   "kind": "photo",
+   "what": "09b_ghee_jars",
+   "credit": "AI-generated illustration supplied by the client"
+  },
+  {
+   "id": "P09c",
+   "file": "09c_parathe.jpg",
+   "kind": "photo",
+   "what": "09c_parathe",
+   "credit": "AI-generated illustration supplied by the client"
+  },
+  {
+   "id": "P10a",
+   "file": "10a_big_pull.jpg",
+   "kind": "photo",
+   "what": "10a_big_pull",
+   "credit": "AI-generated illustration supplied by the client"
+  },
+  {
+   "id": "P10b",
+   "file": "10b_mud_fall.jpg",
+   "kind": "photo",
+   "what": "10b_mud_fall",
+   "credit": "AI-generated illustration supplied by the client"
+  },
+  {
+   "id": "P11",
+   "file": "11_mud_phone.jpg",
+   "kind": "photo",
+   "what": "11_mud_phone",
+   "credit": "AI-generated illustration supplied by the client"
+  }
+ ],
+ "recreations": [],
+ "notes": [
+  "Fictional comedy; all images are AI illustrations supplied by the client."
+ ]
 }

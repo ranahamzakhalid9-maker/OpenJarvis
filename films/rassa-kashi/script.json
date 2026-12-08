@@ -2,65 +2,172 @@
  "title": "Rassa-Kashi Ki Jung",
  "takes": [
   {
-   "take": "T01_open",
+   "take": "N1",
    "lines": [
     {
      "id": 1,
-     "text": "Every cup of coffee starts as a cherry.",
-     "spoken": "Every cup of coffee starts as a cherry.",
-     "hero": "the title, set big",
-     "typed": "FROM CHERRY TO CUP",
-     "gap_after": 0.8
-    }
-   ]
-  },
-  {
-   "take": "T02_journey",
-   "lines": [
+     "text": "Saal do hazaar chhabbees. Do mohalle. Ek rassi.",
+     "spoken": "Saal do hazaar chhabbees. Do mohalle. Ek rassi.",
+     "hero": "cold open, classified file",
+     "typed": "THE GREAT RASSA-KASHI WAR · 2026"
+    },
     {
      "id": 2,
-     "text": "It grows on a shrub, in a band around the equator called the Coffee Belt.",
-     "spoken": "It grows on a shrub, in a band around the equator called the Coffee Belt.",
-     "hero": "card GROW",
-     "typed": "GROW"
+     "text": "Ek taraf, Shergarh ke sher.",
+     "spoken": "Ek taraf, Shergarh ke sher.",
+     "hero": "Shergarh team",
+     "typed": "SHERGARH"
     },
     {
      "id": 3,
-     "text": "Pickers take the ripe cherries, and the fruit is washed or dried away.",
-     "spoken": "Pickers take the ripe cherries, and the fruit is washed or dried away.",
-     "hero": "card PICK",
-     "typed": "PICK"
+     "text": "Doosri taraf, Cheetah Colony ke cheetay.",
+     "spoken": "Doosri taraf, Cheetah Colony ke cheetay.",
+     "hero": "Cheetah Colony team",
+     "typed": "CHEETAH COLONY"
     },
     {
      "id": 4,
-     "text": "The green seed inside is roasted at around 200 degrees.",
-     "spoken": "The green seed inside is roasted at around two hundred degrees.",
-     "hero": "card ROAST; the number rolls up",
-     "typed": "ROAST · 200°C"
+     "text": "Daao par thi mohalle ki izzat, aur ek plate biryani.",
+     "spoken": "Daao par thi mohalle ki izzat, aur ek plate biryani.",
+     "hero": "the biryani prize",
+     "typed": "PRIZE: 1 BIRYANI"
     },
     {
      "id": 5,
-     "text": "Then it is ground, brewed, and poured.",
-     "spoken": "Then it is ground, brewed, and poured.",
-     "hero": "card BREW",
-     "typed": "BREW"
+     "text": "Rassi khinchi. Pasina nikla. Aur jung shuru hui.",
+     "spoken": "Rassi khinchi. Pasina nikla. Aur jung shuru hui.",
+     "hero": "both teams pulling",
+     "typed": "ROUND 1"
+    },
+    {
+     "id": 6,
+     "text": "Lekin das minute baad, Shergarh ki saans phool gayi.",
+     "spoken": "Lekin das minute baad, Shergarh ki saans phool gayi.",
+     "hero": "Shergarh panting; energy counter falls",
+     "typed": "ENERGY 100% → 3%"
+    },
+    {
+     "id": 7,
+     "text": "Aur Chacha Rafiq, rassi par hi baith gaye.",
+     "spoken": "Aur Chacha Rafiq, rassi par hi baith gaye.",
+     "hero": "Chacha on the rope with tea",
+     "typed": "THAK GAYE"
     }
    ]
   },
   {
-   "take": "T03_close",
+   "take": "C1",
    "lines": [
     {
-     "id": 6,
-     "text": "Months of work, for a few minutes in a cup.",
-     "spoken": "Months of work, for a few minutes in a cup.",
-     "hero": "pull back: the whole journey",
+     "id": 8,
+     "text": "Arre bhai, koi ek cup chai to pila do!",
+     "spoken": "Arre bhai, koi ek cup chai to pila do!",
+     "hero": "Chacha speaks",
      "typed": ""
+    }
+   ]
+  },
+  {
+   "take": "N2",
+   "lines": [
+    {
+     "id": 9,
+     "text": "Kya Shergarh yeh jung haar jayega?",
+     "spoken": "Kya Shergarh yeh jung haar jayega?",
+     "hero": "the flag in the storm",
+     "typed": "KYA SHERGARH HAAR JAYEGA?",
+     "gap_after": 1.0
+    },
+    {
+     "id": 10,
+     "text": "Tab Naani ne ek WhatsApp kiya.",
+     "spoken": "Tab Naani ne ek WhatsApp kiya.",
+     "hero": "Naani with her phone",
+     "typed": ""
+    }
+   ]
+  },
+  {
+   "take": "V1",
+   "lines": [
+    {
+     "id": 11,
+     "text": "Bachon! Ghar ka khana aakhri baar kab khaya tha?",
+     "spoken": "Bachon! Ghar ka khana aakhri baar kab khaya tha?",
+     "hero": "Naani's voice note bubble",
+     "typed": ""
+    }
+   ]
+  },
+  {
+   "take": "N3",
+   "lines": [
+    {
+     "id": 12,
+     "text": "Pure Harvest Organics.",
+     "spoken": "Pure Harvest Organics.",
+     "hero": "brand reveal",
+     "typed": "PURE HARVEST ORGANICS"
+    },
+    {
+     "id": 13,
+     "text": "Chakki ka atta. Khalis desi ghee. Garma garam parathe.",
+     "spoken": "Chakki ka atta. Khalis desi ghee. Garma garam parathe.",
+     "hero": "atta, ghee, parathe",
+     "typed": "STONE GROUND · DESI GHEE · PARATHE"
+    },
+    {
+     "id": 14,
+     "text": "Aur phir, ek hi jhatke mein...",
+     "spoken": "Aur phir, ek hi jhatke mein...",
+     "hero": "the big pull",
+     "typed": ""
+    },
+    {
+     "id": 15,
+     "text": "Cheetah Colony seedhi keechar mein!",
+     "spoken": "Cheetah Colony seedhi keechar mein!",
+     "hero": "the mud fall",
+     "typed": "VICTORY"
+    },
+    {
+     "id": 16,
+     "text": "Agle din, Cheetah Colony ne bhi...",
+     "spoken": "Agle din, Cheetah Colony ne bhi...",
+     "hero": "the mud phone",
+     "typed": ""
+    }
+   ]
+  },
+  {
+   "take": "S1",
+   "lines": [
+    {
+     "id": 17,
+     "text": "Hello, Pure Harvest? Hamara bhi order le lo!",
+     "spoken": "Hello, Pure Harvest? Hamara bhi order le lo!",
+     "hero": "Cheetah Sheikh on the phone",
+     "typed": "ORDERED ✓"
+    }
+   ]
+  },
+  {
+   "take": "N4",
+   "lines": [
+    {
+     "id": 18,
+     "text": "Pure Harvest. WhatsApp par order, Islamabad aur Rawalpindi mein. Jaaniye aap kya khaate hain.",
+     "spoken": "Pure Harvest. WhatsApp par order, Islamabad aur Rawalpindi mein. Jaaniye aap kya khaate hain.",
+     "hero": "end card, brand lands last",
+     "typed": "PURE HARVEST ORGANICS"
     }
    ]
   }
  ],
  "fact_notes": [
-  "Replace this template with your own story; keep one note per claim with its source."
+  "Fictional comedy: two invented neighbourhoods, no real countries.",
+  "No health or stamina claim about the products; the win is comic exaggeration, marked 'Dramatization' on the end card.",
+  "Products shown: stone-ground atta and desi ghee (parathe are a dish made from them). Orders on WhatsApp; delivery in Islamabad and Rawalpindi.",
+  "Voices: client-supplied Urdu recordings; 'spoken' is Roman Urdu for the timing tools and captions."
  ]
 }
