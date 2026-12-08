@@ -1,54 +1,112 @@
 {
  "title": "Pure Harvest Organics",
  "takes": [
-  {"take": "T01_open", "lines": [
-   {"id": 1, "text": "Flour is the one thing every home buys, again and again.",
-    "spoken": "Flour is the one thing every home buys, again and again.",
-    "hero": "hero word FLOUR, set big", "typed": "FLOUR"},
-   {"id": 2, "text": "But how many of us know where our wheat actually comes from?",
-    "spoken": "But how many of us know where our wheat actually comes from?",
-    "hero": "card WHERE FROM?", "typed": "WHERE FROM?", "gap_after": 0.7}
-  ]},
-  {"take": "T02_range", "lines": [
-   {"id": 3, "text": "Meet Pure Harvest.",
-    "spoken": "Meet Pure Harvest.",
-    "hero": "brand name, set big", "typed": "PURE HARVEST ORGANICS"},
-   {"id": 4, "text": "Desi wheat, for rotis that taste like home.",
-    "spoken": "Desi wheat, for rotis that taste like home.",
-    "hero": "card DESI WHEAT FLOUR", "typed": "DESI WHEAT FLOUR"},
-   {"id": 5, "text": "Stone ground, the traditional way.",
-    "spoken": "Stone ground, the traditional way.",
-    "hero": "card STONE GROUND", "typed": "STONE GROUND"},
-   {"id": 6, "text": "Multigrain, for those who want more in every bite.",
-    "spoken": "Multigrain, for those who want more in every bite.",
-    "hero": "card MULTIGRAIN", "typed": "MULTIGRAIN"},
-   {"id": 7, "text": "And pure desi ghee, in two hundred fifty gram, five hundred gram, and one kilo jars.",
-    "spoken": "And pure desi ghee, in two hundred fifty gram, five hundred gram, and one kilo jars.",
-    "hero": "card DESI GHEE with three jar sizes", "typed": "DESI GHEE · 250g · 500g · 1kg"}
-  ]},
-  {"take": "T03_reach", "lines": [
-   {"id": 8, "text": "Ordered on WhatsApp. Delivered to your door.",
-    "spoken": "Ordered on WhatsApp. Delivered to your door.",
-    "hero": "card WHATSAPP, arrow to card YOUR DOOR", "typed": "WHATSAPP → YOUR DOOR"},
-   {"id": 9, "text": "Across Islamabad and Rawalpindi.",
-    "spoken": "Across Islamabad and Rawalpindi.",
-    "hero": "two pins on a city card", "typed": "ISLAMABAD · RAWALPINDI"}
-  ]},
-  {"take": "T04_close", "lines": [
-   {"id": 10, "text": "And this is only the beginning.",
-    "spoken": "And this is only the beginning.",
-    "hero": "gentle pull back over the board", "typed": ""},
-   {"id": 11, "text": "Our dream is a farm of our own, from seed to your kitchen.",
-    "spoken": "Our dream is a farm of our own, from seed to your kitchen.",
-    "hero": "card SEED, arrow to card KITCHEN, marked as a dream", "typed": "SEED → KITCHEN"},
-   {"id": 12, "text": "Pure Harvest. Know what you eat.",
-    "spoken": "Pure Harvest. Know what you eat.",
-    "hero": "full board pull back, brand name lands last", "typed": "PURE HARVEST ORGANICS"}
-  ]}
+  {
+   "take": "T01_urdu",
+   "lines": [
+    {
+     "id": 1,
+     "text": "Aata woh cheez hai jo har ghar baar baar khareedta hai.",
+     "spoken": "Aata woh cheez hai jo har ghar baar baar khareedta hai.",
+     "hero": "hero word FLOUR, set big",
+     "typed": "FLOUR",
+     "english": "Flour is the one thing every home buys, again and again."
+    },
+    {
+     "id": 2,
+     "text": "Lekin hum mein se kitne log jaante hain ke hamari gandum aakhir aati kahan se hai?",
+     "spoken": "Lekin hum mein se kitne log jaante hain ke hamari gandum aakhir aati kahan se hai?",
+     "hero": "card WHERE FROM?",
+     "typed": "WHERE FROM?",
+     "english": "But how many of us know where our wheat actually comes from?"
+    },
+    {
+     "id": 3,
+     "text": "Miliye Pure Harvest se.",
+     "spoken": "Miliye Pure Harvest se.",
+     "hero": "brand name, set big",
+     "typed": "PURE HARVEST ORGANICS",
+     "english": "Meet Pure Harvest."
+    },
+    {
+     "id": 4,
+     "text": "Desi gandum ka aata, aisi rotiyon ke liye jin mein ghar ka zaiqa ho.",
+     "spoken": "Desi gandum ka aata, aisi rotiyon ke liye jin mein ghar ka zaiqa ho.",
+     "hero": "card DESI WHEAT FLOUR",
+     "typed": "DESI WHEAT FLOUR",
+     "english": "Desi wheat, for rotis that taste like home."
+    },
+    {
+     "id": 5,
+     "text": "Pathar ki chakki ka pisa hua, riwayati tareeqe se.",
+     "spoken": "Pathar ki chakki ka pisa hua, riwayati tareeqe se.",
+     "hero": "card STONE GROUND",
+     "typed": "STONE GROUND",
+     "english": "Stone ground, the traditional way."
+    },
+    {
+     "id": 6,
+     "text": "Multigrain, un ke liye jo har niwale mein kuch zyada chahte hain.",
+     "spoken": "Multigrain, un ke liye jo har niwale mein kuch zyada chahte hain.",
+     "hero": "card MULTIGRAIN",
+     "typed": "MULTIGRAIN",
+     "english": "Multigrain, for those who want more in every bite."
+    },
+    {
+     "id": 7,
+     "text": "Aur khalis desi ghee, do sau pachaas gram, paanch sau gram, aur ek kilo ke jar mein.",
+     "spoken": "Aur khalis desi ghee, do sau pachaas gram, paanch sau gram, aur ek kilo ke jar mein.",
+     "hero": "card DESI GHEE with three jar sizes",
+     "typed": "DESI GHEE · 250g · 500g · 1kg",
+     "english": "And pure desi ghee, in two hundred fifty gram, five hundred gram, and one kilo jars."
+    },
+    {
+     "id": 8,
+     "text": "WhatsApp par order kijiye, aur delivery aap ke darwaze tak.",
+     "spoken": "WhatsApp par order kijiye, aur delivery aap ke darwaze tak.",
+     "hero": "card WHATSAPP, arrow to card YOUR DOOR",
+     "typed": "WHATSAPP → YOUR DOOR",
+     "english": "Ordered on WhatsApp. Delivered to your door."
+    },
+    {
+     "id": 9,
+     "text": "Islamabad aur Rawalpindi bhar mein.",
+     "spoken": "Islamabad aur Rawalpindi bhar mein.",
+     "hero": "two pins on a city card",
+     "typed": "ISLAMABAD · RAWALPINDI",
+     "english": "Across Islamabad and Rawalpindi."
+    },
+    {
+     "id": 10,
+     "text": "Aur yeh to bas shuruaat hai.",
+     "spoken": "Aur yeh to bas shuruaat hai.",
+     "hero": "gentle pull back over the board",
+     "typed": "",
+     "english": "And this is only the beginning."
+    },
+    {
+     "id": 11,
+     "text": "Hamara khwab hai apna ek farm, beej se le kar aap ke kitchen tak.",
+     "spoken": "Hamara khwab hai apna ek farm, beej se le kar aap ke kitchen tak.",
+     "hero": "card SEED, arrow to card KITCHEN, marked as a dream",
+     "typed": "SEED → KITCHEN",
+     "english": "Our dream is a farm of our own, from seed to your kitchen."
+    },
+    {
+     "id": 12,
+     "text": "Pure Harvest. Jaaniye aap kya khaate hain.",
+     "spoken": "Pure Harvest. Jaaniye aap kya khaate hain.",
+     "hero": "full board pull back, brand name lands last",
+     "typed": "PURE HARVEST ORGANICS",
+     "english": "Pure Harvest. Know what you eat."
+    }
+   ]
+  }
  ],
  "fact_notes": [
   "All product facts come from the brand brief given by the client: desi wheat flour, stone ground flour, multigrain flour, desi ghee in 250g, 500g and 1kg jars; orders on WhatsApp; delivery in Islamabad and Rawalpindi.",
   "No health claims, no organic certification, no prices.",
-  "The farm is shown only as a dream (future), never as a fact."
+  "The farm is shown only as a dream (future), never as a fact.",
+  "Voice: client-supplied Urdu recording (audio/source/urdu_voice.wav). 'text' and 'spoken' hold Roman Urdu so the timing tools (a-z only) and captions work; 'english' keeps the approved English line."
  ]
 }

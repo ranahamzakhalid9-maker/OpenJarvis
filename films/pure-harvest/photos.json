@@ -1,5 +1,100 @@
 {
  "grade": "natural",
- "photos": [],
- "recreations": []
+ "photos": [
+  {
+   "id": "P01",
+   "file": "01_flour.jpg",
+   "kind": "photo",
+   "what": "Hands kneading atta in a steel paraat",
+   "credit": "AI-generated illustration supplied by the client"
+  },
+  {
+   "id": "P02",
+   "file": "02_where_from.jpg",
+   "kind": "photo",
+   "what": "Wheat grains in an open palm over a jute sack",
+   "credit": "AI-generated illustration supplied by the client"
+  },
+  {
+   "id": "P03",
+   "file": "03_brand_wheat.jpg",
+   "kind": "photo",
+   "what": "Golden wheat stalks at sunset",
+   "credit": "AI-generated illustration supplied by the client"
+  },
+  {
+   "id": "P04",
+   "file": "04_desi_wheat_roti.jpg",
+   "kind": "photo",
+   "what": "Rotis in a basket, one puffing on a tawa",
+   "credit": "AI-generated illustration supplied by the client"
+  },
+  {
+   "id": "P05",
+   "file": "05_stone_ground.jpg",
+   "kind": "photo",
+   "what": "Traditional stone chakki",
+   "credit": "AI-generated illustration supplied by the client"
+  },
+  {
+   "id": "P06",
+   "file": "06_multigrain.jpg",
+   "kind": "photo",
+   "what": "Bowl of multigrain flour with grains",
+   "credit": "AI-generated illustration supplied by the client"
+  },
+  {
+   "id": "P07",
+   "file": "07_ghee_jars.jpg",
+   "kind": "photo",
+   "what": "Three jars of desi ghee, three sizes",
+   "credit": "AI-generated illustration supplied by the client"
+  },
+  {
+   "id": "P08",
+   "file": "08a_phone_order.jpg",
+   "kind": "photo",
+   "what": "Hand holding a phone with a chat app (screen text blurred)",
+   "credit": "AI-generated illustration supplied by the client"
+  },
+  {
+   "id": "P09",
+   "file": "09_twin_cities.jpg",
+   "kind": "photo",
+   "what": "Aerial view of a green city below hills (illustrative)",
+   "credit": "AI-generated illustration supplied by the client"
+  },
+  {
+   "id": "P10",
+   "file": "10_beginning.jpg",
+   "kind": "photo",
+   "what": "Young wheat rows at sunrise (illustrative, not the brand's farm)",
+   "credit": "AI-generated illustration supplied by the client"
+  },
+  {
+   "id": "P11",
+   "file": "11a_seed.jpg",
+   "kind": "photo",
+   "what": "Wheat seed sprouting in soil",
+   "credit": "AI-generated illustration supplied by the client"
+  },
+  {
+   "id": "P12",
+   "file": "11b_kitchen.jpg",
+   "kind": "photo",
+   "what": "Family kitchen table with flour, rotis and ghee",
+   "credit": "AI-generated illustration supplied by the client"
+  },
+  {
+   "id": "P13",
+   "file": "12_end_background.jpg",
+   "kind": "photo",
+   "what": "Cream linen with wheat stalks, end card",
+   "credit": "AI-generated illustration supplied by the client"
+  }
+ ],
+ "recreations": [],
+ "notes": [
+  "All images are AI-generated illustrations supplied by the client; none shows the brand's own farm, which is only a dream."
+ ]
 }
