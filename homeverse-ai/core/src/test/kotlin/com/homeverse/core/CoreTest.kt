@@ -129,6 +129,15 @@ class ParserTest {
         NotificationParser(rules).ignored(n("You paid Rs 100 to X", pkg = "other.pkg"))
     }
 
+    @Test fun easypaisaVariants() {
+        assertEquals(50_000L, p.detected(n("Rs. 500 has been sent to 03001234567. Transaction ID: 12345678901", "Easypaisa")).amountMinor)
+        assertEquals(40_000L, p.detected(n("Rs 400 mobile load successful for 03001234567. TID 1122334455", "Easypaisa")).amountMinor)
+        assertEquals(50_000L, p.detected(n("Aap ne Rs. 500 03001234567 ko bheje. TID 12345678901", "Easypaisa")).amountMinor)
+        p.ignored(n("Payment Successful", "Easypaisa"))            // no amount: cannot invent one
+        p.ignored(n("Your Easypaisa account balance is Rs 5,000", "Easypaisa"))
+        p.ignored(n("Login successful. Your OTP is 1234", "Easypaisa"))
+    }
+
     // ---- Dedupe ----
     @Test fun duplicateByReference() {
         val a = p.detected(n("Rs 500 paid to Foodpanda. TID 1234567890", t = 0))

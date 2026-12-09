@@ -58,7 +58,7 @@ object DefaultRules {
     val online = ParserRule(
         name = "Online / digital payment",
         kind = TxKind.ONLINE_PAYMENT,
-        trigger = Regex("\\b(paid|payment|purchase[d]?|debited|spent|sent|transferred|transfer|bill|pos|e-?commerce|online)\\b", I),
+        trigger = Regex("\\b(paid|payment|purchase[d]?|debited|spent|sent|transferred|transfer|bill|pos|e-?commerce|online|successful(ly)?|mobile load|load|recharge|bheje|bheja|bhejay|bhej diye|ada|kharch)\\b", I),
     )
 
     /** ATM first: an "ATM debit" must not be read as an online payment. */
@@ -106,7 +106,7 @@ class NotificationParser(private val rules: List<ParserRule> = DefaultRules.all)
         private val LOGIN = Regex("\\b(log(ged)?[- ]?in|sign(ed)?[- ]?in|new device|device (added|registered)|login)\\b", I)
         private val FAILED = Regex("\\b(fail(ed|ure)?|declined|unsuccessful|insufficient|reversed|reversal|refund(ed)?|cancell?ed|rejected|unable|not (?:successful|completed)|error)\\b", I)
         private val INCOMING = Regex("\\b(credited|received|receive|deposit(ed)?|cash[- ]?in|added to your|top[- ]?up)\\b", I)
-        private val STRONG_OUT = Regex("\\b(debited|withdrawn|withdrawal|withdrew|paid|purchase[d]?|spent|sent|transferred)\\b", I)
+        private val STRONG_OUT = Regex("\\b(debited|withdrawn|withdrawal|withdrew|paid|purchase[d]?|spent|sent|transferred|recharge|mobile load|bheje|bheja|bhejay)\\b", I)
         private val BALANCE_CTX = Regex("(balance|\\bbal\\b|available|avail\\b|\\bfee\\b|charge|limit|\\btax\\b|\\bwht\\b)", I)
 
         private val AMOUNT = Regex(
