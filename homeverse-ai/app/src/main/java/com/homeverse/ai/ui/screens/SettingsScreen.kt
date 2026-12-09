@@ -22,7 +22,9 @@ import androidx.lifecycle.Lifecycle
 import androidx.lifecycle.LifecycleEventObserver
 import com.homeverse.ai.data.CustomRule
 import com.homeverse.ai.data.Prefs
+import com.homeverse.ai.notif.DetectionLog
 import com.homeverse.ai.notif.Outcome
+import com.homeverse.ai.ui.fmtDateShort
 import com.homeverse.ai.ui.MainViewModel
 import com.homeverse.ai.ui.components.GlassCard
 import com.homeverse.ai.ui.components.SectionTitle
@@ -71,6 +73,8 @@ fun SettingsScreen(vm: MainViewModel, onBack: () -> Unit, requestPostNotificatio
     val paused by vm.prefs.paused.collectAsState()
     val monitored by vm.prefs.monitored.collectAsState()
     val rules by vm.prefs.customRules.collectAsState()
+    val log by DetectionLog.entries.collectAsState()
+    val learning by DetectionLog.learning.collectAsState()
     var explain by remember { mutableStateOf(false) }
     var showRule by remember { mutableStateOf(false) }
     var appQuery by remember { mutableStateOf("") }
@@ -117,6 +121,27 @@ fun SettingsScreen(vm: MainViewModel, onBack: () -> Unit, requestPostNotificatio
                     Text("Pause detection", Modifier.weight(1f))
                     Switch(paused, { vm.prefs.setPaused(it) })
                 }
+            }
+        }
+        item { SectionTitle("Detection log — why was it (not) detected?") }
+        item {
+            GlassCard(Modifier.fillMaxWidth()) {
+                Text("Shows what the selected apps really sent and what HOMEVERSE AI did with it. Kept in memory only; cleared when the app closes.", color = HV.Muted)
+                Row(verticalAlignment = Alignment.CenterVertically) {
+                    Text("Learning mode: list the package name of every app that notifies (content not read)", Modifier.weight(1f))
+                    Switch(learning, { DetectionLog.learning.value = it })
+                }
+                TextButton(onClick = { DetectionLog.clear() }) { Text("Clear log") }
+                if (log.isEmpty()) Text("Nothing yet. Make a payment, then come back here.", color = HV.Amber)
+            }
+        }
+        items(log.size) { i ->
+            val e = log[i]
+            GlassCard(Modifier.fillMaxWidth()) {
+                Text("${e.label} · ${e.pkg} · ${fmtDateShort(e.time)}", color = HV.Muted, style = MaterialTheme.typography.bodyMedium)
+                if (e.title.isNotBlank()) Text(e.title, fontWeight = FontWeight.SemiBold)
+                if (e.text.isNotBlank()) Text(e.text)
+                Text(e.result, color = if (e.result.startsWith("DETECTED")) HV.Green else HV.Amber, fontWeight = FontWeight.SemiBold)
             }
         }
         item { SectionTitle("Apps to monitor (${monitored.size} selected)") }
